@@ -17,3 +17,14 @@ GLB distribution and pack license list
 https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/LICENSES.md
 Files under public/glb/{easy_enemies_pack,platformer_game_pack,dinosaurs_pack,animals_pack,modular_men}.
 Pelagia animates the human skeleton procedurally.
+
+Settlement meshes from the same distribution and CC0 license:
+real_time_strategy_pack — Ultimate Fantasy RTS
+https://quaternius.com/packs/ultimatefantasyrts.html
+Market, Barracks, Farm, Farm Wheat, Houses 1, Storage and TownCenter (FirstAge Level1).
+medieval_village_pack — Medieval Village Pack (Bonfire_Lit)
+https://quaternius.com/packs/medievalvillage.html
+medieval_weapons_pack — Modular Weapons Pack (Hammer_Small)
+https://quaternius.com/packs/medievalweapons.html
+survival_pack — Survival Pack (Axe, Shovel)
+https://quaternius.com/packs/survival.html
