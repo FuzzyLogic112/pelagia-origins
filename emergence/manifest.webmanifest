@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "lang": "zh-CN",
+  "name": "涌现 · 数字生命",
+  "short_name": "涌现",
+  "description": "从海洋中的数字生命，到人类聚落与文明演化。",
+  "orientation": "landscape",
+  "display": "standalone",
+  "background_color": "#03101f",
+  "theme_color": "#03101f",
+  "categories": ["games", "simulation"],
+  "icons": [
+    {"src": "index.icon.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "crest-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "crest-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
