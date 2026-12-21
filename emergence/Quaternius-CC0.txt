@@ -1,0 +1,19 @@
+3D models and animal animation by Quaternius
+Creative Commons Zero v1.0 Universal (CC0 1.0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Frog — Easy Enemy Pack
+https://quaternius.com/packs/easyenemy.html
+Crab — Platformer Game Kit
+https://quaternius.com/packs/ultimateplatformer.html
+Stegosaurus, Trex — Animated Dinosaur Pack
+https://quaternius.com/packs/animateddinosaurs.html
+Stag, Horse, Bull, Alpaca, Fox, Wolf, Husky — Ultimate Animated Animal Pack
+https://quaternius.com/packs/ultimateanimatedanimals.html
+Adventurer — Ultimate Modular Men Pack
+https://quaternius.com/packs/ultimatemodularcharacters.html
+
+GLB distribution and pack license list
+https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/LICENSES.md
+Files under public/glb/{easy_enemies_pack,platformer_game_pack,dinosaurs_pack,animals_pack,modular_men}.
+Pelagia animates the human skeleton procedurally.
