@@ -28,3 +28,8 @@ medieval_weapons_pack — Modular Weapons Pack (Hammer_Small)
 https://quaternius.com/packs/medievalweapons.html
 survival_pack — Survival Pack (Axe, Shovel)
 https://quaternius.com/packs/survival.html
+
+0.14 city view — Ultimate Fantasy RTS (real_time_strategy_pack)
+https://quaternius.com/packs/ultimatefantasyrts.html
+Additional town centers, temple, housing, markets, storage, towers, walls, barracks,
+windmill, wonder, trees, rocks and crates. Quaternius, CC0 1.0.
