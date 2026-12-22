@@ -154,6 +154,69 @@ if (window.isSecureContext && "serviceWorker" in navigator && !window.Capacitor?
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
 		</canvas>
+<!--deck--><style>
+#deck {display:none}
+@media(min-aspect-ratio: 17/10) and (orientation:landscape) {
+  #deck[data-on="1"] {display:contents}
+  #deck nav {position:fixed;z-index:4;top:0;bottom:0;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:clamp(8px,4dvh,42px);
+    background:linear-gradient(165deg,#102d35,#04141e 63%,#09222b);color:#e4c48e;
+    width:calc(50vw - 80dvh);box-shadow:inset 0 0 0 1px #bd9b5030}
+  #deck nav:first-child {left:0}
+  #deck nav:last-child {right:0}
+  #deck nav::before,#deck nav::after {content:"";width:1px;height:9dvh;background:linear-gradient(transparent,#ae905d)}
+  #deck nav::after {transform:rotate(180deg)}
+  #deck button {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:1px solid transparent;
+   background:transparent;color:#d6e4e2;letter-spacing:.09em;font:500 clamp(12px,3.15dvh,17px) system-ui,sans-serif;
+   width:min(85%,84px);min-height:clamp(46px,15dvh,86px);padding:0;cursor:pointer;touch-action:manipulation}
+  #deck button[aria-pressed=true],#deck button:active,#deck button:hover {color:#ffe0a9;background:#70593b38;border-color:#dbb4748c}
+  #deck svg {width:clamp(21px,6dvh,31px);height:clamp(21px,6dvh,31px);stroke:currentColor;stroke-width:1.55;fill:none;stroke-linejoin:round;stroke-linecap:round}
+}
+</style>
+<div id="deck"></div>
+<script>
+(() => {
+  const dock=document.getElementById('deck');
+  const items={
+    'royal:4':['朝政','M3 6l5 4 4-7 4 7 5-4-2 11H5L3 6M6 21h12'],
+    'royal:5':['新区','M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM17.5 14v7M14 17.5h7'],
+    'royal:6':['战场','M5 20L20 5V3h-3L4 17m-2-3 8 8M4 4h3l14 14M14 22l8-8M3 5l7 7M13 15l6 6'],
+    animals:['图鉴','M12 6Q6 2 2 5v14q5-3 10 0 5-3 10 0V5q-5-3-10 1v13'],
+    'tab:9':['文明','M2 19h20M5 16V9h14v7M2 9l10-6 10 6M9 10v6m6 0v-6'],
+    'tab:10':['列国','M4 22V3c6-4 10 4 16 0v11c-6 4-10-4-16 0'],
+    pause:['暂停','M7 5h3v14H7zM14 5h3v14h-3z'],
+    play:['运行','M6 3l15 9-15 9z'],
+    day:['一天','M4 4l12 8-12 8zM20 4v16'],
+    files:['存档','M3 3h14l4 4v14H3zM7 21v-8h10v8M7 3v5h9V3']
+  };
+  let pending='',state='';
+  window.gameDeck={poll(on,realm,stopped,page) {
+    const key=[on,realm,stopped,page].join('/');
+    if (key!==state){
+      state=key;
+      dock.dataset.on=on && (innerWidth-1.6*innerHeight)>=112?'1':'0';
+      dock.replaceChildren();
+      for (const group of [realm?['royal:4','royal:5','royal:6']:['animals','tab:9','tab:10'],[stopped?'play':'pause','day','files']]){
+        const nav=document.createElement('nav');
+        for (const id of group){
+          const el=document.createElement('button');
+          const [label,path]=items[id];
+          el.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>'+label;
+          el.setAttribute('aria-pressed',String(page===id));
+          el.onclick=()=>{pending=id==='play'?'pause':id;document.getElementById('canvas').focus({preventScroll:true})};
+          nav.append(el);
+        }
+        dock.append(nav);
+      }
+    }
+    const value=pending;
+    pending='';
+    return on?value:'';
+  }};
+  addEventListener('resize',()=>{state=''});
+})();
+</script>
+<!--/deck-->
 
 		<noscript>
 			Your browser does not support JavaScript.
@@ -168,7 +231,7 @@ if (window.isSecureContext && "serviceWorker" in navigator && !window.Capacitor?
 
 		<script src="runtime.js"></script><script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":10453368,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":10514288,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
