@@ -1,7 +1,7 @@
 // The whole bundle must be available before installing this build. Keep the active
 // worker alive until every previous game session has closed.
 const prefix = "pelagia-emergence:" + self.registration.scope + ":";
-const current = prefix + "50e05020d00f264e8925";
+const current = prefix + "d4a48176d5271befc184";
 const scopeUrl = self.registration.scope;
 const resources = new Set(["index.html", "index.icon.png", "index.apple-touch-icon.png", "crest-512.png", "manifest.webmanifest", "index.js", "index.wasm", "index.pck", "runtime.js", "ocean.wasm", "index.audio.position.worklet.js", "index.audio.worklet.js"].map(path => new URL(path, scopeUrl).href));
 self.addEventListener("install", event => {
