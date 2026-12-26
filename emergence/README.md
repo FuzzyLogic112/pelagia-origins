@@ -33,6 +33,6 @@
 
 ## 一起维护
 
-[构建指南](docs/BUILD.md) · [移动端](docs/APP.md) · [设计与范围](docs/DESIGN.md) · [验证范围](docs/TESTS.md) · [贡献指南](CONTRIBUTING.md)
+[构建指南](https://github.com/FuzzyLogic112/pelagia-emergence/blob/main/docs/BUILD.md) · [移动端](https://github.com/FuzzyLogic112/pelagia-emergence/blob/main/docs/APP.md) · [设计与范围](https://github.com/FuzzyLogic112/pelagia-emergence/blob/main/docs/DESIGN.md) · [验证范围](https://github.com/FuzzyLogic112/pelagia-emergence/blob/main/docs/TESTS.md) · [贡献指南](https://github.com/FuzzyLogic112/pelagia-emergence/blob/main/CONTRIBUTING.md)
 
 游戏由 Godot 4.8 和 C++20 构成。模拟在本机运行，无需账号或外部 AI 服务。欢迎提交复现步骤、性能记录、翻译和小范围改进。原创代码使用 [MIT](LICENSE)，模型、字体和引擎的授权见 [第三方声明](NOTICE.md)。
